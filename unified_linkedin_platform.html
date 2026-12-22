@@ -570,6 +570,24 @@ a:hover { text-decoration: underline; }
   align-items: center;
 }
 
+.top-menu-link-btn {
+  padding: 8px 14px;
+  border: 1px solid rgba(255, 205, 96, .75);
+  background: rgba(255, 205, 96, .16);
+  color: #fff;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.2s;
+}
+
+.top-menu-link-btn:hover {
+  background: rgba(255, 205, 96, .28);
+  text-decoration: none;
+}
+
 .social-btn {
   padding: 8px 14px;
   border: 1px solid rgba(255,255,255,.25);
@@ -676,13 +694,24 @@ a:hover { text-decoration: underline; }
     display: none;
   }
 
+  .top-menu-inner {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
   .top-menu-actions {
     gap: 8px;
+    width: 100%;
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: 2px;
   }
 
   .social-btn,
-  .top-menu-cta {
+  .top-menu-cta,
+  .top-menu-link-btn {
     padding: 7px 12px;
+    flex: 0 0 auto;
   }
 
   .usage-steps {
@@ -713,10 +742,10 @@ a:hover { text-decoration: underline; }
       <a href="#profiles" onclick="switchTab('profiles', this); return false;">Samples</a>
       <a href="#comparison" onclick="switchTab('comparison', this); return false;">Compare</a>
       <a href="#blueprint" onclick="switchTab('blueprint', this); return false;">Blueprint</a>
-      <a class="highlight-link" href="thought-leaders.html" target="_blank" rel="noopener">Thought Leaders ★</a>
       <a href="#resources" onclick="switchTab('resources', this); return false;">Resources</a>
     </div>
     <div class="top-menu-actions">
+      <a class="top-menu-link-btn" href="thought-leaders.html" target="_blank" rel="noopener">Thought Leaders ★</a>
       <button id="likeBtn" class="social-btn" onclick="toggleLike()" aria-label="Like this page">♡ Like <span id="likeCount" class="like-count">0</span></button>
       <button id="shareBtn" class="social-btn" onclick="sharePage()" aria-label="Share this page">Share</button>
       <button class="top-menu-cta" onclick="alert('Get Started - Coming Soon')">Get Started →</button>
@@ -737,46 +766,8 @@ a:hover { text-decoration: underline; }
     <button class="tab-btn" onclick="switchTab('profiles', this)">👤 Sample Profiles</button>
     <button class="tab-btn" onclick="switchTab('comparison', this)">📊 Comparison</button>
     <button class="tab-btn" onclick="switchTab('blueprint', this)">📘 Brand Blueprint</button>
+    <button class="tab-btn" onclick="window.open('thought-leaders.html', '_blank', 'noopener')">⭐ Thought Leaders</button>
     <button class="tab-btn" onclick="switchTab('resources', this)">📚 Resources</button>
-  </div>
-</div>
-
-<!-- ═══════════════════════════════════════════════ -->
-<!-- HOW TO USE GUIDE                               -->
-<!-- ═══════════════════════════════════════════════ -->
-<div id="site-guide" class="usage-guide">
-  <div class="usage-guide-card">
-    <div class="usage-guide-title">How To Use This Website (Start Here)</div>
-    <div class="usage-guide-desc">Follow this sequence to get the best result quickly. Start with your brand direction, then optimize your profile, then execute content and tracking routines.</div>
-    <div class="usage-steps">
-      <div class="usage-step">
-        <strong>Step 1 - Brand Direction</strong>
-        <span>Open Brand Strategy and define your niche, audience, and value proposition in one clear sentence.</span>
-      </div>
-      <div class="usage-step">
-        <strong>Step 2 - Profile Build</strong>
-        <span>Use AI Profile Builder to rewrite headline, About, and experience bullets with measurable outcomes.</span>
-      </div>
-      <div class="usage-step">
-        <strong>Step 3 - Model From Samples</strong>
-        <span>Go to Sample Profiles, pick your closest role, and adapt structure, skills, and weekly post themes.</span>
-      </div>
-      <div class="usage-step">
-        <strong>Step 4 - Execute 30 Days</strong>
-        <span>Follow Blueprint + Strategy Plus sections to run a focused 30-day content and engagement plan.</span>
-      </div>
-      <div class="usage-step">
-        <strong>Step 5 - Measure and Improve</strong>
-        <span>Use Comparison and Resources tabs to benchmark progress and refine tools, cadence, and positioning.</span>
-      </div>
-    </div>
-    <div class="usage-quick-links">
-      <button onclick="switchTab('brand', this)">Open Brand Strategy</button>
-      <button onclick="switchTab('ai', this)">Open AI Profile Builder</button>
-      <button onclick="switchTab('profiles', this)">Open Sample Profiles</button>
-      <button onclick="switchTab('blueprint', this)">Open Brand Blueprint</button>
-      <button onclick="switchTab('resources', this)">Open Resources</button>
-    </div>
   </div>
 </div>
 
@@ -799,6 +790,44 @@ a:hover { text-decoration: underline; }
   </div>
 
   <div class="page-wrap">
+    <!-- HOW TO USE GUIDE -->
+    <div id="site-guide" class="usage-guide" style="margin-top: 4px; padding: 0; max-width: 100%;">
+      <div class="usage-guide-card">
+        <div class="usage-guide-title">How To Use This Website (Start Here)</div>
+        <div class="usage-guide-desc">Follow this sequence to get the best result quickly. Start with your brand direction, then optimize your profile, then execute content and tracking routines.</div>
+        <div class="usage-steps">
+          <div class="usage-step">
+            <strong>Step 1 - Brand Direction</strong>
+            <span>Open Brand Strategy and define your niche, audience, and value proposition in one clear sentence.</span>
+          </div>
+          <div class="usage-step">
+            <strong>Step 2 - Profile Build</strong>
+            <span>Use AI Profile Builder to rewrite headline, About, and experience bullets with measurable outcomes.</span>
+          </div>
+          <div class="usage-step">
+            <strong>Step 3 - Model From Samples</strong>
+            <span>Go to Sample Profiles, pick your closest role, and adapt structure, skills, and weekly post themes.</span>
+          </div>
+          <div class="usage-step">
+            <strong>Step 4 - Execute 30 Days</strong>
+            <span>Follow Blueprint + Strategy Plus sections to run a focused 30-day content and engagement plan.</span>
+          </div>
+          <div class="usage-step">
+            <strong>Step 5 - Measure and Improve</strong>
+            <span>Use Comparison and Resources tabs to benchmark progress and refine tools, cadence, and positioning.</span>
+          </div>
+        </div>
+        <div class="usage-quick-links">
+          <button onclick="switchTab('brand', this)">Open Brand Strategy</button>
+          <button onclick="switchTab('ai', this)">Open AI Profile Builder</button>
+          <button onclick="switchTab('profiles', this)">Open Sample Profiles</button>
+          <button onclick="switchTab('blueprint', this)">Open Brand Blueprint</button>
+          <button onclick="window.open('thought-leaders.html', '_blank', 'noopener')">Open Thought Leaders</button>
+          <button onclick="switchTab('resources', this)">Open Resources</button>
+        </div>
+      </div>
+    </div>
+
     <!-- SECTION 1: BRAND FOUNDATION -->
     <div class="section-head">
       <div class="section-title">01 · Brand Foundation</div>
