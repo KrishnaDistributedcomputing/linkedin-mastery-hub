@@ -1,0 +1,126 @@
+{
+  "cleanUrls": false,
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/unified_linkedin_platform.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin-mastery-hub",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin-mastery-hub/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin_tools_directory.html",
+      "destination": "/tools/",
+      "permanent": true
+    },
+    {
+      "source": "/thought-leaders.html",
+      "destination": "/thought-leaders/",
+      "permanent": true
+    },
+    {
+      "source": "/krishna_linkedin_brand_strategy_marketplace%20(1).html",
+      "destination": "/brand-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/krishna_linkedin_brand_strategy_marketplace (1).html",
+      "destination": "/brand-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/brand-strategy-marketplace",
+      "destination": "/brand-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/brand-strategy-marketplace/",
+      "destination": "/brand-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/profiles/ai-product-manager/",
+      "destination": "/profiles/ai-product-manager.html",
+      "permanent": true
+    },
+    {
+      "source": "/profiles/ai-qa-evaluator/",
+      "destination": "/profiles/ai-qa-evaluator.html",
+      "permanent": true
+    },
+    {
+      "source": "/profiles/ai-solutions-architect/",
+      "destination": "/profiles/ai-solutions-architect.html",
+      "permanent": true
+    },
+    {
+      "source": "/profiles/cloud-engineer/",
+      "destination": "/profiles/cloud-engineer.html",
+      "permanent": true
+    },
+    {
+      "source": "/profiles/cybersecurity-analyst/",
+      "destination": "/profiles/cybersecurity-analyst.html",
+      "permanent": true
+    },
+    {
+      "source": "/profiles/data-analyst/",
+      "destination": "/profiles/data-analyst.html",
+      "permanent": true
+    },
+    {
+      "source": "/profiles/data-engineer/",
+      "destination": "/profiles/data-engineer.html",
+      "permanent": true
+    },
+    {
+      "source": "/profiles/devops-engineer/",
+      "destination": "/profiles/devops-engineer.html",
+      "permanent": true
+    },
+    {
+      "source": "/profiles/fresher-software-engineer/",
+      "destination": "/profiles/fresher-software-engineer.html",
+      "permanent": true
+    },
+    {
+      "source": "/profiles/genai-consultant/",
+      "destination": "/profiles/genai-consultant.html",
+      "permanent": true
+    },
+    {
+      "source": "/profiles/head-of-ai/",
+      "destination": "/profiles/head-of-ai.html",
+      "permanent": true
+    },
+    {
+      "source": "/profiles/junior-frontend-developer/",
+      "destination": "/profiles/junior-frontend-developer.html",
+      "permanent": true
+    },
+    {
+      "source": "/profiles/machine-learning-engineer/",
+      "destination": "/profiles/machine-learning-engineer.html",
+      "permanent": true
+    },
+    {
+      "source": "/profiles/nlp-engineer/",
+      "destination": "/profiles/nlp-engineer.html",
+      "permanent": true
+    },
+    {
+      "source": "/profiles/prompt-engineer/",
+      "destination": "/profiles/prompt-engineer.html",
+      "permanent": true
+    }
+  ]
+}

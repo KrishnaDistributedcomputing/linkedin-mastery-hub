@@ -1,0 +1,24 @@
+# LinkedIn Blueprint
+
+> Independent LinkedIn brand-strategy guide, tools directory, and sample profiles for professionals who want clearer positioning, better profiles, and consistent content systems.
+
+Preferred host: https://linkedinblueprint.com
+Publisher: Krishna Venkataraman (https://www.linkedin.com/in/krishnavenk)
+Disclosure: Tool links are informational. The site states it receives no affiliate commissions. Pricing notes were independently verified in May 2026 and may change.
+
+## Primary pages
+
+- [LinkedIn Mastery Hub](https://linkedinblueprint.com/): Brand strategy, profile systems, AI profile prompts, sample-profile workflow, comparison guidance, and resources in one hub.
+- [LinkedIn Tools Directory](https://linkedinblueprint.com/tools/): Independently reviewed content, analytics, profile, and related tools with pricing notes and a detailed FAQ.
+- [Brand Strategy Playbook](https://linkedinblueprint.com/brand-strategy/): Profile, content, authority, SSI, engagement, networking, and 90-day roadmap guidance for LinkedIn brand building.
+- [Thought Leaders to Follow](https://linkedinblueprint.com/thought-leaders/): Curated creators and pages grouped by focus area for studying brand and content systems.
+- [How to use this site](https://linkedinblueprint.com/how-to-use/): Five-step sequence from brand direction through profile build, samples, 30-day execution, and measurement.
+- [Sample profiles](https://linkedinblueprint.com/profiles/data-analyst.html): Role-based LinkedIn sample profiles (illustrative examples for structure and positioning).
+- [About](https://linkedinblueprint.com/about/): Who publishes the site and what it covers.
+- [Contact](https://linkedinblueprint.com/contact/): How to reach the publisher.
+- [Privacy](https://linkedinblueprint.com/privacy/): Privacy and disclosure notes.
+
+## Optional
+
+- [sitemap.xml](https://linkedinblueprint.com/sitemap.xml)
+- [robots.txt](https://linkedinblueprint.com/robots.txt)
